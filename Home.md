@@ -1,1 +1,1 @@
-Welcome to the SBAO-15MW-FOWT-UMaine-semi-sub wiki!
+Welcome to the **Design optimization of floating offshore wind turbine with surrogate models** wiki!
